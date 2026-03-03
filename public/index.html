@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width", initial-scale="1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="style.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" 
+                rel="stylesheet">
+        <title>Chat Application</title>
+    </head>
+    <body>
+        <h1 class="title">iChat</h1>
+        <div class="main">
+            <div class="name-input">
+                <span><i class="fas fa-user"></i></span>
+                <input type="text" id="name-input" class="name-input" value="anonymous" maxlength="20"/>
+            </div>
+            <ul class="message-container" id="container">
+            <li class="message-left">
+            <p class="message">
+            <span>bluebird . 20 jan 2026</span>
+            </p>
+            </li>
+
+            <li class="message-right">
+            <p class="message">
+            <span>bluebird . 20 jan 2026</span>
+            </p>
+            </li>
+
+            <li class="message-feedback">
+                <p class="feedback" id="feedback"> ... is typing a message</p>
+            </li>
+            </ul>
+
+
+            <form  class="message-form" id="message-form">
+            <input type="text" name="message" id="message-input" class="message-input"/>
+            <div class="v-divider"></div>
+            <button type="submit" class="send">send<span><i class="fas fa-paper-plane"></i></span></button>
+           </form>
+          
+        </div>
+         <h3 class="clients-total" id="clientsTotal">Total Clients:2</h3>
+         <script src="/socket.io/socket.io.js"></script>
+       
+         <script src="main.js"></script>
+    </body>
+</html>
